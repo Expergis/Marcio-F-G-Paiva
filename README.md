@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Márcio</h1>
+<h1>Hello, I'm Márcio</h1>
 
 <!-- Typing SVG - animated header focused on Distributed Systems & Cloud Computing -->
 <a href="https://github.com/Marcio-F-G-Paiva">
