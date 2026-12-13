@@ -1,0 +1,33 @@
+<svg width="860" height="104" viewBox="0 0 860 104" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Language mix: Java 61%, Rust 18%, OCaml 10%, PLSQL 5%, C 3%, Python 2%">
+  <rect width="860" height="104" fill="#000000"/>
+  <rect x="0.5" y="0.5" width="859" height="103" fill="none" stroke="#242424" stroke-width="1"/>
+  <path d="M-4 0 H4 M0 -4 V4" stroke="#8a6d1f" stroke-width="1"/>
+  <path d="M856 0 H864 M860 -4 V4" stroke="#8a6d1f" stroke-width="1"/>
+  <path d="M-4 104 H4 M0 100 V108" stroke="#8a6d1f" stroke-width="1"/>
+  <path d="M856 104 H864 M860 100 V108" stroke="#8a6d1f" stroke-width="1"/>
+  <rect x="18" y="22" width="824" height="10" fill="#141414" rx="2"/>
+  <rect x="18.0" y="22" width="501.2" height="10" fill="#d4af37" rx="1.5"/>
+  <rect x="521.2" y="22" width="148.6" height="10" fill="#b8962f" rx="1.5"/>
+  <rect x="671.7" y="22" width="80.6" height="10" fill="#9a7b26" rx="1.5"/>
+  <rect x="754.4" y="22" width="40.8" height="10" fill="#7a611d" rx="1.5"/>
+  <rect x="797.1" y="22" width="25.9" height="10" fill="#5a4715" rx="1.5"/>
+  <rect x="825.1" y="22" width="14.9" height="10" fill="#3a2d0f" rx="1.5"/>
+  <circle cx="22.0" cy="50.0" r="3.2" fill="#d4af37"/>
+  <text x="34.0" y="54" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b8b8b">Java</text>
+  <text x="124.0" y="54" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e8e8e6">61%</text>
+  <circle cx="434.0" cy="50.0" r="3.2" fill="#b8962f"/>
+  <text x="446.0" y="54" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b8b8b">Rust</text>
+  <text x="536.0" y="54" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e8e8e6">18%</text>
+  <circle cx="22.0" cy="72.0" r="3.2" fill="#9a7b26"/>
+  <text x="34.0" y="76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b8b8b">OCaml</text>
+  <text x="124.0" y="76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e8e8e6">10%</text>
+  <circle cx="434.0" cy="72.0" r="3.2" fill="#7a611d"/>
+  <text x="446.0" y="76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b8b8b">PL/SQL</text>
+  <text x="536.0" y="76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e8e8e6">5%</text>
+  <circle cx="22.0" cy="94.0" r="3.2" fill="#5a4715"/>
+  <text x="34.0" y="98" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b8b8b">C</text>
+  <text x="124.0" y="98" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e8e8e6">3%</text>
+  <circle cx="434.0" cy="94.0" r="3.2" fill="#3a2d0f"/>
+  <text x="446.0" y="98" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b8b8b">Python</text>
+  <text x="536.0" y="98" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e8e8e6">2%</text>
+</svg>

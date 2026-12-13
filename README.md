@@ -1,89 +1,149 @@
 <div align="center">
-
-<h1>Hello, I'm Márcio</h1>
-
-<!-- Typing SVG - animated header focused on Distributed Systems & Cloud Computing -->
-<a href="https://github.com/Marcio-F-G-Paiva">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=D4AF37&center=true&vCenter=true&width=520&lines=Distributed+Systems+%7C+Cloud+Computing;Backend+Architecture+%7C+Infrastructure;Building+resilient+%26+scalable+systems" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-<!-- Contact badges -->
-<a href="https://github.com/Marcio-F-G-Paiva" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="mailto:marcio.f.g.paiva@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-header.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-header-light.svg" />
+    <img src="./assets/terminal-header-light.svg" alt="Animated terminal introducing Márcio Paiva" width="100%" />
+  </picture>
 </div>
 
----
+<img src="./assets/rule.svg" width="100%" height="4" alt="" />
 
-### about
+### <img src="./assets/dot.svg" width="9" height="9" alt="" /> 01 · Identity & GitHub
 
-I'm focused on **Distributed Systems**, **Cloud Computing**, and **High-Performance Backend Engineering**.
-Passionate about designing resilient architectures, scalable services, and low-latency infrastructure.
+<table>
+  <tr>
+    <td width="150"><strong>Uptime</strong></td><td width="330">2y 11m</td>
+    <td width="150"><strong>Repositories</strong></td><td>12</td>
+  </tr>
+  <tr>
+    <td><strong>Focus</strong></td><td>Distributed systems</td>
+    <td><strong>Stars</strong></td><td>1</td>
+  </tr>
+  <tr>
+    <td><strong>Interests</strong></td><td>High Performance Systems · System Design</td>
+    <td><strong>Followers</strong></td><td>2</td>
+  </tr>
+  <tr>
+    <td><strong>Systems</strong></td><td>Kafka · Linux</td>
+    <td><strong>Member since</strong></td><td>Dec 2023</td>
+  </tr>
+  <tr>
+    <td><strong>Languages</strong></td><td>Java · Rust · OCaml · C · Python</td>
+    <td><strong>Top language</strong></td><td>Java</td>
+  </tr>
+</table>
 
----
+<img src="./assets/rule.svg" width="100%" height="4" alt="" />
 
-### languages
+### <img src="./assets/dot.svg" width="9" height="9" alt="" /> 02 · Selected work
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
+<table>
+  <tr>
+    <td><a href="https://github.com/Expergis/netcode-shooter"><code>netcode-shooter</code></a></td>
+    <td><code>Rust</code></td>
+    <td>128 Hz authoritative server, client prediction, lag-compensated rewind</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Expergis/sd"><code>sd</code></a></td>
+    <td><code>Java</code></td>
+    <td>REST + gRPC services, Kafka replication, mutual TLS</td>
+  </tr>
+  <tr>
+    <td width="190"><a href="https://github.com/Expergis/dns-sentinel"><code>dns-sentinel</code></a></td>
+    <td width="80"><code>Rust</code></td>
+    <td>DNS server, recursive resolver and edge anomaly detection</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Expergis/advent_of_code_2026"><code>advent_of_code_2026</code></a></td>
+    <td><code>Rust</code></td>
+    <td>Solutions for the 2026 puzzles</td>
+  </tr>
+</table>
 
-### cloud & distributed systems
+<img src="./assets/rule.svg" width="100%" height="4" alt="" />
 
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-</p>
+### <img src="./assets/dot.svg" width="9" height="9" alt="" /> 03 · Earlier projects
 
-### databases & data
+<table>
+  <tr>
+    <td width="190"><a href="https://github.com/Expergis/aed-trains"><code>aed-trains</code></a></td>
+    <td width="80"><code>Java</code></td>
+    <td>Railway network manager on hand-written AVL trees, hash tables and linked lists</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Expergis/ada"><code>ada</code></a></td>
+    <td><code>Java</code></td>
+    <td>Graph, scheduling and counting problems, including the Magic Beams project</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Expergis/rc"><code>rc</code></a></td>
+    <td><code>Python</code></td>
+    <td>TCP application protocol, reliable UDP, routed topologies</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Expergis/bd"><code>bd</code></a></td>
+    <td><code>Oracle</code></td>
+    <td>SQL/PL-SQL library management database</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Expergis/fso"><code>fso</code></a></td>
+    <td><code>C</code></td>
+    <td>Block-based read-only filesystem with inodes and an inspection shell</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Expergis/lap"><code>lap</code></a></td>
+    <td><code>OCaml</code></td>
+    <td>Darts checkout enumeration and a persistent Petri-net library</td>
+  </tr>
+</table>
 
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-</p>
+<img src="./assets/rule.svg" width="100%" height="4" alt="" />
 
-### tools & frameworks
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
-</p>
-
----
-
-### stats & activity
+### <img src="./assets/dot.svg" width="9" height="9" alt="" /> 04 · Language mix
 
 <div align="center">
-
-<a href="https://github.com/Marcio-F-G-Paiva">
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Marcio-F-G-Paiva&show_icons=true&theme=dark&bg_color=09090b&title_color=d4af37&icon_color=d4af37&text_color=d4d4d8&border_color=27272a&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-</a>
-<a href="https://github.com/Marcio-F-G-Paiva">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Marcio-F-G-Paiva&theme=dark&background=09090B&border=27272A&stroke=D4AF37&ring=D4AF37&fire=D4AF37&currStreakNum=D4AF37&sideNums=FAFAFA&sideLabels=A1A1AA&dates=A1A1AA" alt="GitHub Streak Stats" />
-</a>
-
+  <img src="./assets/language-mix.svg" width="100%" alt="Language mix across public repositories: Java 61%, Rust 18%, OCaml 10%, PL/SQL 5%, C 3%, Python 2%" />
 </div>
 
----
+<img src="./assets/rule.svg" width="100%" height="4" alt="" />
 
-<div align="center">
-  <i>"A genius admires simplicity."</i>
-</div>
+### <img src="./assets/dot.svg" width="9" height="9" alt="" /> 05 · Toolkit
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java" height="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" height="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" title="C" height="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" alt="Rust" title="Rust" height="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ocaml/ocaml-original.svg" alt="OCaml" title="OCaml" height="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" height="40" />&nbsp;&nbsp;&nbsp;
+  <br /><br />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" height="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" title="Linux" height="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" height="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" alt="Apache Kafka" title="Apache Kafka" height="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grpc/grpc-original.svg" alt="gRPC" title="gRPC" height="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" height="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Oracle" title="Oracle" height="40" />&nbsp;&nbsp;&nbsp;
+</p>
+
+<img src="./assets/rule.svg" width="100%" height="4" alt="" />
+
+### <img src="./assets/dot.svg" width="9" height="9" alt="" /> 06 · Contact
+
+<table>
+  <tr>
+    <td width="150"><strong>Email</strong></td>
+    <td width="330"><a href="mailto:marcio.f.g.paiva@gmail.com">marcio.f.g.paiva@gmail.com</a></td>
+    <td width="150"><strong>GitHub</strong></td>
+    <td><a href="https://github.com/Expergis">github.com/Expergis</a></td>
+  </tr>
+  <tr>
+    <td><strong>LinkedIn</strong></td>
+    <td><a href="https://www.linkedin.com/in/m%C3%A1rcio-paiva-4b46a63a2/">márcio-paiva</a></td>
+    <td><strong>Status</strong></td><td>open to opportunities</td>
+  </tr>
+</table>
+
+<img src="./assets/rule.svg" width="100%" height="4" alt="" />
+
+<p align="center"><i>A genius admires simplicity.</i></p>
